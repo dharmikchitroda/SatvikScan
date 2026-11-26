@@ -5,17 +5,22 @@
     <!-- UI General Labels -->
     <string name="diet_gyan_badge_jain">ઋષિઓનું જ્ઞાન</string>
     <string name="diet_gyan_badge_swami">ભક્તિ અને પવિત્રતા</string>
+    <string name="diet_gyan_badge_veg">શુદ્ધ શાકાહારી</string>
     <string name="diet_gyan_tagline_jain">આધ્યાત્મિક વિકાસ માટે પવિત્ર આહાર નિયમો</string>
     <string name="diet_gyan_tagline_swami">આધ્યાત્મિક ઉન્નતિ માટે પવિત્ર શાકાહારી નિયમો</string>
+    <string name="diet_gyan_tagline_veg">માંસ, ઈંડા અને પ્રાણીજન્ય સામગ્રીથી મુક્ત શુદ્ધ શાકાહારી આહાર</string>
     <string name="diet_gyan_download_btn">આહાર માર્ગદર્શિકા ડાઉનલોડ કરો</string>
     <string name="diet_gyan_footer_jain">જાગૃતિ સાથે આહાર કરો 🙏</string>
     <string name="diet_gyan_footer_swami">આહાર અને વિચારોની પવિત્રતા 🙏</string>
+    <string name="diet_gyan_footer_veg">દરેક કોળિયામાં કરુણા અને શુદ્ધતા પસંદ કરો 🙏</string>
     <string name="diet_gyan_footer_tagline">તમે જેવું ખાશો તેવા જ બનશો - Satvik Scan</string>
     <string name="diet_gyan_label_religious">ધાર્મિક કારણ અને સંદર્ભ</string>
     <string name="diet_gyan_label_scientific">વૈજ્ઞાનિક ઉત્પત્તિ</string>
     <string name="diet_gyan_toast_downloading">માર્ગદર્શિકા ડાઉનલોડ પ્રારંભ થઈ…</string>
     <string name="diet_gyan_title_jain">જૈન આહાર જ્ઞાન</string>
     <string name="diet_gyan_title_swami">સ્વામિનારાયણ આહાર જ્ઞાન</string>
+    <string name="diet_gyan_title_veg">શુદ્ધ શાકાહારી માર્ગદર્શિકા</string>
+    <string name="diet_gyan_veg_coming_soon">શુદ્ધ શાકાહારી સામગ્રી માર્ગદર્શિકા ટૂંક સમયમાં અહીં દેખાશે.</string>
 
 
     <!--            JAIN GUIDELINES                  -->
@@ -409,9 +414,11 @@
     <string name="diet_swami_title_strict">સ્વામિનારાયણ (ચુસ્ત)</string>
     <string name="diet_jain_title_strict">જૈન (ચુસ્ત)</string>
     <string name="diet_custom_title">કસ્ટમ આહાર</string>
+    <string name="diet_veg_title">શુદ્ધ શાકાહારી</string>
     <string name="diet_swami_desc">ડુંગળી, લસણ અને અન્ય ઘણી સામગ્રી મુક્ત.</string>
     <string name="diet_jain_desc">કંદમૂળ, મધ અને અન્ય ઘણી સામગ્રી મુક્ત.</string>
     <string name="diet_custom_desc">કસ્ટમ બાકાત સામગ્રી સક્રિય કરેલ છે.</string>
+    <string name="diet_veg_desc">માંસ, ઈંડા અને પ્રાણીજન્ય સામગ્રી મુક્ત.</string>
     <string name="select_diet_toast_saved">%1$s આહાર સફળતાપૂર્વક સાચવવામાં આવ્યો! ✓</string>
 
     <!-- Welcome Screen -->
@@ -422,6 +429,7 @@
     <string name="welcome_footer">તમે આહાર સેટિંગ્સ પાછળથી બદલી શકો છો</string>
     <string name="profile_guide_jain">જૈન સામગ્રી માર્ગદર્શિકા</string>
     <string name="profile_guide_swami">સ્વામિનારાયણ સામગ્રી માર્ગદર્શિકા</string>
+    <string name="profile_guide_veg">શુદ્ધ શાકાહારી સામગ્રી માર્ગદર્શિકા</string>
     <string name="profile_guide_custom">કસ્ટમ સામગ્રી માર્ગદર્શિકા</string>
 
     <!-- Camera Permission & Error Messages -->

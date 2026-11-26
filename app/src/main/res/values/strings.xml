@@ -4,17 +4,22 @@
     <!-- UI General Labels -->
     <string name="diet_gyan_badge_jain">WISDOM OF SAGES</string>
     <string name="diet_gyan_badge_swami">DEVOTION &amp; PURITY</string>
+    <string name="diet_gyan_badge_veg">PURE VEGETARIAN</string>
     <string name="diet_gyan_tagline_jain">Sacred dietary principles for spiritual growth</string>
     <string name="diet_gyan_tagline_swami">Pure vegetarian principles for spiritual elevation</string>
+    <string name="diet_gyan_tagline_veg">Plant &amp; dairy based purity free from meat, eggs &amp; animal additives</string>
     <string name="diet_gyan_download_btn">Download Full Dietary Guide</string>
     <string name="diet_gyan_footer_jain">Eat with awareness 🙏</string>
     <string name="diet_gyan_footer_swami">Purity in thoughts and food 🙏</string>
+    <string name="diet_gyan_footer_veg">Choose compassion in every bite 🙏</string>
     <string name="diet_gyan_footer_tagline">You are what you eat - Satvik Scan</string>
     <string name="diet_gyan_label_religious">RELIGIOUS REASON</string>
     <string name="diet_gyan_label_scientific">SCIENTIFIC ORIGIN</string>
     <string name="diet_gyan_toast_downloading">Downloading Full Guide PDF…</string>
     <string name="diet_gyan_title_jain">Jain DietGyan</string>
     <string name="diet_gyan_title_swami">Swaminarayan DietGyan</string>
+    <string name="diet_gyan_title_veg">Pure Vegetarian Guide</string>
+    <string name="diet_gyan_veg_coming_soon">Pure Vegetarian ingredient guidelines will appear here once configured.</string>
 
 
     <!--             JAIN GUIDELINES                 -->
@@ -409,9 +414,11 @@
     <string name="diet_swami_title_strict">Swaminarayan (Pure)</string>
     <string name="diet_jain_title_strict">Jain (Pure)</string>
     <string name="diet_custom_title">Custom Diet</string>
+    <string name="diet_veg_title">Pure Vegetarian</string>
     <string name="diet_swami_desc">No onion, garlic, and many more.</string>
     <string name="diet_jain_desc">No root vegetables, honey, or many more...</string>
     <string name="diet_custom_desc">Custom ingredient exclusions enabled.</string>
+    <string name="diet_veg_desc">No meat, eggs, or animal-derived additives.</string>
     <string name="select_diet_toast_saved">%1$s diet saved successfully! ✓</string>
 
     <!-- Welcome Screen -->
@@ -422,6 +429,7 @@
     <string name="welcome_footer">YOU CAN CHANGE YOUR DIET SETTINGS LATER</string>
     <string name="profile_guide_jain">Jain Ingredient Guide</string>
     <string name="profile_guide_swami">Swaminarayan Ingredient Guide</string>
+    <string name="profile_guide_veg">Pure Vegetarian Ingredient Guide</string>
     <string name="profile_guide_custom">Custom Ingredient Guide</string>
 
     <!-- Camera Permission & Error Messages -->

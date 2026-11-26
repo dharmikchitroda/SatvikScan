@@ -5,17 +5,22 @@
     <!-- UI General Labels -->
     <string name="diet_gyan_badge_jain">ऋषियों का ज्ञान</string>
     <string name="diet_gyan_badge_swami">भक्ति और पवित्रता</string>
+    <string name="diet_gyan_badge_veg">शुद्ध शाकाहारी</string>
     <string name="diet_gyan_tagline_jain">आध्यात्मिक विकास के लिए पवित्र आहार नियम</string>
     <string name="diet_gyan_tagline_swami">आध्यात्मिक उन्नति के लिए शुद्ध शाकाहारी नियम</string>
+    <string name="diet_gyan_tagline_veg">मांस, अंडे और पशु-जनित योजकों से मुक्त शुद्ध शाकाहारी आहार</string>
     <string name="diet_gyan_download_btn">आहार मार्गदर्शिका डाउनलोड करें</string>
     <string name="diet_gyan_footer_jain">जागरूकता के साथ भोजन करें 🙏</string>
     <string name="diet_gyan_footer_swami">आहार और विचारों की पवित्रता 🙏</string>
+    <string name="diet_gyan_footer_veg">हर निवाले में करुणा और शुद्धता चुनें 🙏</string>
     <string name="diet_gyan_footer_tagline">जैसा खाओ अन्न, वैसा बने मन - Satvik Scan</string>
     <string name="diet_gyan_label_religious">धार्मिक कारण और संदर्भ</string>
     <string name="diet_gyan_label_scientific">वैज्ञानिक उत्पत्ति</string>
     <string name="diet_gyan_toast_downloading">मार्गदर्शिका डाउनलोड शुरू हो रही है…</string>
     <string name="diet_gyan_title_jain">जैन आहार ज्ञान</string>
     <string name="diet_gyan_title_swami">स्वामिनारायण आहार ज्ञान</string>
+    <string name="diet_gyan_title_veg">शुद्ध शाकाहारी मार्गदर्शिका</string>
+    <string name="diet_gyan_veg_coming_soon">शुद्ध शाकाहारी सामग्री मार्गदर्शिका शीघ्र यहाँ दिखाई देगी।</string>
 
 
     <!--            JAIN GUIDELINES                  -->
@@ -410,9 +415,11 @@
     <string name="diet_swami_title_strict">स्वामिनारायण (सख्त)</string>
     <string name="diet_jain_title_strict">जैन (सख्त)</string>
     <string name="diet_custom_title">कस्टम आहार</string>
+    <string name="diet_veg_title">शुद्ध शाकाहारी</string>
     <string name="diet_swami_desc">प्याज, लहसुन और अन्य कई सामग्री मुक्त।</string>
     <string name="diet_jain_desc">कंदमूल, शहद और अन्य कई सामग्री मुक्त।</string>
     <string name="diet_custom_desc">कस्टम सामग्री अपवर्जन सक्रिय है।</string>
+    <string name="diet_veg_desc">मांस, अंडे और पशु-जनित सामग्री मुक्त।</string>
     <string name="select_diet_toast_saved">%1$s आहार सफलतापूर्वक सहेजा गया! ✓</string>
 
     <!-- Welcome Screen -->
@@ -423,6 +430,7 @@
     <string name="welcome_footer">आप आहार सेटिंग्स बाद में भी बदल सकते हैं</string>
     <string name="profile_guide_jain">जैन सामग्री मार्गदर्शिका</string>
     <string name="profile_guide_swami">स्वामिनारायण सामग्री मार्गदर्शिका</string>
+    <string name="profile_guide_veg">शुद्ध शाकाहारी सामग्री मार्गदर्शिका</string>
     <string name="profile_guide_custom">कस्टम सामग्री मार्गदर्शिका</string>
 
     <!-- Camera Permission & Error Messages -->
