@@ -207,11 +207,11 @@
     <string name="swami_narcotics_chip1">No Intoxicants</string>
     <string name="swami_narcotics_chip2">Mental Purity</string>
 
-    <!-- 5. Animal-derived Additives (E120/E441/E542/E901/E904/E1105) -->
-    <string name="swami_additives_animal_title">E120 / E441 / E542 / E901 / E904 / E1105</string>
-    <string name="swami_additives_animal_subtitle">Carmine, Gelatin, Bone Phosphate, Beeswax, Shellac, Lysozyme</string>
-    <string name="swami_additives_animal_rel">"These food additives are derived from insects, bees, eggs or animal sources, hence not acceptable as per Swaminarayan dietary principles. (Shikshapatri principle of animal-food renunciation &amp; traditional Swaminarayan guidance)"</string>
-    <string name="swami_additives_animal_sci">Carmine – natural dye from Cochineal insect; Gelatin – gelling agent from animal collagen; Bone Phosphate – from animal bones; Beeswax – natural wax from honeybees; Shellac – natural resin from Lac insect; Lysozyme – enzyme from egg whites.</string>
+    <!-- 5. Animal-derived Additives (E120/E441/E542/E904/E1105) -->
+    <string name="swami_additives_animal_title">E120 / E441 / E542 / E904 / E1105</string>
+    <string name="swami_additives_animal_subtitle">Carmine, Gelatin, Bone Phosphate, Shellac, Lysozyme</string>
+    <string name="swami_additives_animal_rel">"These food additives are derived from insects, eggs or animal sources, hence not acceptable as per Swaminarayan dietary principles. (Shikshapatri principle of animal-food renunciation &amp; traditional Swaminarayan guidance)"</string>
+    <string name="swami_additives_animal_sci">Carmine – natural dye from Cochineal insect; Gelatin – gelling agent from animal collagen; Bone Phosphate – from animal bones; Shellac – natural resin from Lac insect; Lysozyme – enzyme from egg whites.</string>
     <string name="swami_additives_animal_chip1">Animal-derived</string>
     <string name="swami_additives_animal_chip2">Strictly Avoid</string>
 
@@ -462,7 +462,7 @@
     <string name="about_diet_jain_desc">No root vegetables, honey, or animal products.</string>
     <string name="about_diet_swami">Swaminarayan</string>
     <string name="about_diet_swami_desc">No onion, garlic, meat, or intoxicants.</string>
-    <string name="about_diet_vegan">Vegan</string>
+    <string name="about_diet_vegan">Pure Vegetarian</string>
     <string name="about_diet_vegan_desc">No animal-derived ingredients or additives.</string>
     <string name="about_diet_custom">Custom</string>
     <string name="about_diet_custom_desc">Define your own ingredient exclusions.</string>
@@ -515,5 +515,46 @@
     <string name="privacy_feature_no_id_desc">No device ID or user tracking token is sent with network requests.</string>
     <string name="privacy_verified_badge">VERIFIED SATVIKSCAN PRIVACY STANDARD</string>
     <string name="privacy_version_date">v1.0.0 • Last updated: July 2026</string>
+
+    <!-- Pure Vegetarian Guidelines & Filter Reasons -->
+    <string name="veg_meat_title">Meat, Poultry &amp; Animal Fat</string>
+    <string name="veg_meat_subtitle">Beef, Pork, Mutton, Chicken, Lard, Tallow, Suet, Meat Broth, Aspic</string>
+    <string name="veg_meat_rel">"Strictly avoided in a Pure Vegetarian diet as it involves killing or harvesting tissues and fats from animals and birds."</string>
+    <string name="veg_meat_sci">Derived directly from animal flesh, muscle tissue, broth, or rendered animal body fat (lard, tallow, suet).</string>
+
+    <string name="veg_seafood_title">Fish, Seafood &amp; Marine Extracts</string>
+    <string name="veg_seafood_subtitle">Fish Oil, Cod Liver Oil, Anchovy, Sardine, Tuna, Shrimp, Crab, Shellfish, Krill, Caviar</string>
+    <string name="veg_seafood_rel">"Strictly avoided in a Pure Vegetarian diet as all aquatic creatures, fish, shellfish, and marine extracts are non-vegetarian."</string>
+    <string name="veg_seafood_sci">Obtained from marine fish, crustaceans (shrimp, crab, lobster), molluscs (oyster, squid, octopus), fish roe, or crustacean shells.</string>
+
+    <string name="veg_egg_title">Eggs &amp; Egg Derivatives</string>
+    <string name="veg_egg_subtitle">Egg Powder, Egg White/Yolk, Albumin, Ovalbumin, Lysozyme (E1105), Egg Lecithin</string>
+    <string name="veg_egg_rel">"Strictly avoided in Indian Pure Vegetarian diets as eggs and egg-derived proteins or enzymes are of animal/avian origin."</string>
+    <string name="veg_egg_sci">Derived from bird eggs, including egg white proteins (ovalbumin, ovomucoid, lysozyme E1105) and egg yolk phospholipids (egg lecithin).</string>
+
+    <string name="veg_animal_additives_title">Animal Tissue, Bone &amp; Insect Additives</string>
+    <string name="veg_animal_additives_subtitle">Gelatin (E441), Carmine (E120), Bone Char/Meal/Phosphate (E542), Animal Rennet/Pepsin/Collagen/Keratin</string>
+    <string name="veg_animal_additives_rel">"Strictly avoided in a Pure Vegetarian diet because these additives are extracted from animal skin, bones, stomachs, blood, or insects."</string>
+    <string name="veg_animal_additives_sci">Includes collagen/gelatin (E441), cochineal insect dye (E120), bone-derived phosphate (E542), bone char, animal blood plasma, keratin, elastin, and animal-derived enzymes.</string>
+
+    <string name="veg_suspect_enzymes_title">Source-Uncertain Enzymes &amp; Proteins</string>
+    <string name="veg_suspect_enzymes_subtitle">Rennet, Pepsin, Isinglass, Collagen, Albumin, Chitin/Chitosan, Enzymes</string>
+    <string name="veg_suspect_enzymes_rel">"Caution: These ingredients are often animal-derived (stomach, fish, or crustacean shells), though microbial or fungal versions exist. Verify the source before consuming."</string>
+    <string name="veg_suspect_enzymes_sci">May originate from animal organs, fish swim bladders, or crustacean shells unless explicitly certified as microbial, fungal, or plant-based.</string>
+
+    <string name="veg_suspect_additives_title">Source-Uncertain Emulsifiers &amp; E-Codes</string>
+    <string name="veg_suspect_additives_subtitle">E322, E422, E470/E470b, E471, E472, E475, E570, E627, E631, E635, E920 (L-Cysteine)</string>
+    <string name="veg_suspect_additives_rel">"Caution: These food additives can be produced from either plant oils/fermentation or animal fats, feathers, meat, and fish. Check for a vegetarian source."</string>
+    <string name="veg_suspect_additives_sci">Fatty acid derivatives (E470-E475, E570, E422), nucleotides (E627, E631, E635), lecithin (E322), and L-cysteine (E920) have both plant/microbial and animal manufacturing pathways.</string>
+
+    <string name="veg_suspect_vitamins_title">Source-Uncertain Vitamins &amp; Omega-3</string>
+    <string name="veg_suspect_vitamins_subtitle">Omega-3, EPA, DHA, Vitamin D3 (Cholecalciferol)</string>
+    <string name="veg_suspect_vitamins_rel">"Caution: Omega-3 (EPA/DHA) is commonly sourced from fish oil, and Vitamin D3 is often made from sheep wool lanolin or fish oil. Verify plant/algae origin."</string>
+    <string name="veg_suspect_vitamins_sci">EPA/DHA may come from marine fish oil or microalgae; Vitamin D3 may be synthesized from lanolin, fish liver oil, or plant lichen.</string>
+
+    <string name="veg_suspect_flavours_title">Source-Uncertain Flavourings</string>
+    <string name="veg_suspect_flavours_subtitle">Natural Flavours, Chicken Flavour, Meat Flavour, Fish Flavour</string>
+    <string name="veg_suspect_flavours_rel">"Caution: Flavourings labelled as natural or meat/chicken/fish flavour may use real animal extracts or vegetarian plant-based blends. Verify the product label."</string>
+    <string name="veg_suspect_flavours_sci">Commercial flavouring formulations may contain animal-derived extracts, broth concentrates, or purely synthetic/plant-derived aroma compounds.</string>
 
 </resources>

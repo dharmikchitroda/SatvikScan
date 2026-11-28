@@ -208,10 +208,10 @@
     <string name="swami_narcotics_chip2">मानसिक पवित्रता</string>
 
     <!-- 5. Animal-derived Additives -->
-    <string name="swami_additives_animal_title">E120 / E441 / E542 / E901 / E904 / E1105</string>
-    <string name="swami_additives_animal_subtitle">Carmine, Gelatin, Bone Phosphate, Beeswax, Shellac, Lysozyme</string>
-    <string name="swami_additives_animal_rel">"ये फूड एडिटिव्स कीड़ों, मधुमक्खी, अंडे या पशुजन्य स्रोतों से प्राप्त होने के कारण स्वामिनारायण आहार सिद्धांत अनुसार स्वीकार्य नहीं हैं। (शिक्षापत्री में पशुजन्य आहार त्याग का सिद्धांत)"</string>
-    <string name="swami_additives_animal_sci">क्रमशः कोचीनियल कीड़े से रंग, पशु कोलेजन से जेलिंग एजेंट, पशु हड्डियों से बोन फॉस्फेट, मधुमक्खी का मोम, लाख कीड़े से रेजिन और अंडे से एंजाइम।</string>
+    <string name="swami_additives_animal_title">E120 / E441 / E542 / E904 / E1105</string>
+    <string name="swami_additives_animal_subtitle">Carmine, Gelatin, Bone Phosphate, Shellac, Lysozyme</string>
+    <string name="swami_additives_animal_rel">"ये फूड एडिटिव्स कीड़ों, अंडे या पशुजन्य स्रोतों से प्राप्त होने के कारण स्वामिनारायण आहार सिद्धांत अनुसार स्वीकार्य नहीं हैं। (शिक्षापत्री में पशुजन्य आहार त्याग का सिद्धांत)"</string>
+    <string name="swami_additives_animal_sci">क्रमशः कोचीनियल कीड़े से रंग, पशु कोलेजन से जेलिंग एजेंट, पशु हड्डियों से बोन फॉस्फेट, लाख कीड़े से रेजिन और अंडे से एंजाइम।</string>
     <string name="swami_additives_animal_chip1">पशुजन्य</string>
     <string name="swami_additives_animal_chip2">पूर्ण त्याग</string>
 
@@ -463,7 +463,7 @@
     <string name="about_diet_jain_desc">कंदमूल (जमींकंद), शहद या मांसाहारी उत्पाद वर्जित।</string>
     <string name="about_diet_swami">स्वामीनारायण</string>
     <string name="about_diet_swami_desc">प्याज, लहसुन, मांस या नशीले पदार्थ वर्जित।</string>
-    <string name="about_diet_vegan">वीगन</string>
+    <string name="about_diet_vegan">शुद्ध शाकाहारी</string>
     <string name="about_diet_vegan_desc">कोई भी पशु-व्युत्पन्न सामग्री या एडिटिव्स नहीं।</string>
     <string name="about_diet_custom">कस्टम</string>
     <string name="about_diet_custom_desc">अपनी पसंद के अनुसार सामग्री को प्रतिबंधित करें।</string>
@@ -516,5 +516,46 @@
     <string name="privacy_feature_no_id_desc">नेटवर्क अनुरोधों के साथ कोई डिवाइस आईडी या ट्रैकिंग टोकन नहीं भेजा जाता।</string>
     <string name="privacy_verified_badge">सत्यापित सात्विक स्कैन गोपनीयता मानक</string>
     <string name="privacy_version_date">v1.0.0 • अंतिम अपडेट: जुलाई 2026</string>
+
+    <!-- Pure Vegetarian Guidelines & Filter Reasons -->
+    <string name="veg_meat_title">मांस, मुर्गी और पशु चर्बी</string>
+    <string name="veg_meat_subtitle">गोमांस, सूअर, भेड़, मुर्गी, लार्ड, टैलो, मांस का शोरबा, एस्पिक</string>
+    <string name="veg_meat_rel">"शुद्ध शाकाहारी आहार में पूरी तरह वर्जित, क्योंकि यह पशुओं और पक्षियों के मांस, ऊतक और चर्बी से प्राप्त होता है।"</string>
+    <string name="veg_meat_sci">सीधे पशुओं के मांस, मांसपेशियों, शोरबे या पशु शरीर की चर्बी (लार्ड, टैलो, सुएट) से प्राप्त होता है।</string>
+
+    <string name="veg_seafood_title">मछली, समुद्री जीव और अर्क</string>
+    <string name="veg_seafood_subtitle">मछली का तेल, कॉड लिवर ऑयल, टूना, सैल्मन, झींगा, केकड़ा, शेलफिश, क्रिल, कैवियार</string>
+    <string name="veg_seafood_rel">"शुद्ध शाकाहारी आहार में पूरी तरह वर्जित, क्योंकि सभी जलीय जीव, मछली और समुद्री अर्क मांसाहारी हैं।"</string>
+    <string name="veg_seafood_sci">समुद्री मछली, क्रस्टेशियन (झींगा, केकड़ा, लॉबस्टर), मोलस्क (सीप, स्क्विड, ऑक्टोपस), मछली के अंडे या कवच से प्राप्त।</string>
+
+    <string name="veg_egg_title">अंडा और अंडे से बने उत्पाद</string>
+    <string name="veg_egg_subtitle">अंडे का पाउडर, सफेदी/जर्दी, एल्ब्यूमिन, लाइसोजाइम (E1105), अंडे का लेसिथिन</string>
+    <string name="veg_egg_rel">"भारतीय शुद्ध शाकाहारी आहार में अंडा और उससे बने प्रोटीन या एंजाइम पूरी तरह वर्जित हैं।"</string>
+    <string name="veg_egg_sci">पक्षियों के अंडे, अंडे की सफेदी के प्रोटीन (ओवाल्ब्यूमिन, ओवोम्यूकोइड, लाइसोजाइम E1105) और जर्दी के लेसिथिन से प्राप्त।</string>
+
+    <string name="veg_animal_additives_title">पशु ऊतक, हड्डी और कीट आधारित एडिटिव्स</string>
+    <string name="veg_animal_additives_subtitle">जिलेटिन (E441), कारमाइन (E120), अस्थि कोयला/फॉस्फेट (E542), पशु रेनेट/पेप्सिन/कोलेजन</string>
+    <string name="veg_animal_additives_rel">"शुद्ध शाकाहारी आहार में पूरी तरह वर्जित, क्योंकि ये एडिटिव्स पशुओं की त्वचा, हड्डियों, पेट, रक्त या कीड़ों से निकाले जाते हैं।"</string>
+    <string name="veg_animal_additives_sci">इसमें जिलेटिन (E441), कोचीनील कीट रंग (E120), हड्डियों का फॉस्फेट (E542), बोन चार, पशु रक्त प्लाज़्मा, केराटिन और पशु एंजाइम शामिल हैं।</string>
+
+    <string name="veg_suspect_enzymes_title">संदिग्ध स्रोत वाले एंजाइम और प्रोटीन</string>
+    <string name="veg_suspect_enzymes_subtitle">रेनेट, पेप्सिन, आइसिंग्लास, कोलेजन, एल्ब्यूमिन, काइटिन/काइटोसन, एंजाइम</string>
+    <string name="veg_suspect_enzymes_rel">"सावधानी: ये तत्व अक्सर पशु अंगों, मछली या क्रस्टेशियन कवच से मिलते हैं, हालांकि माइक्रोबियल/फंगल विकल्प भी संभव हैं। सेवन से पहले स्रोत जांचें।"</string>
+    <string name="veg_suspect_enzymes_sci">जब तक स्पष्ट रूप से माइक्रोबियल, फंगल या वनस्पति-जनित प्रमाणित न हो, तब तक इनका स्रोत पशु या समुद्री जीव हो सकता है।</string>
+
+    <string name="veg_suspect_additives_title">संदिग्ध स्रोत वाले इमल्सीफायर और E-कोड</string>
+    <string name="veg_suspect_additives_subtitle">E322, E422, E470/E470b, E471, E472, E475, E570, E627, E631, E635, E920 (एल-सिस्टीन)</string>
+    <string name="veg_suspect_additives_rel">"सावधानी: ये एडिटिव्स वनस्पति तेल या किण्वन के अलावा पशु चर्बी, पंख, मांस या मछली से भी बन सकते हैं। शाकाहारी स्रोत की पुष्टि करें।"</string>
+    <string name="veg_suspect_additives_sci">फैटी एसिड डेरिवेटिव (E470-E475, E570, E422), राइबोन्यूक्लियोटाइड्स (E627, E631, E635), लेसिथिन (E322) और एल-सिस्टीन (E920) वनस्पति या पशु दोनों स्रोतों से बन सकते हैं।</string>
+
+    <string name="veg_suspect_vitamins_title">संदिग्ध स्रोत वाले विटामिन और ओमेगा-3</string>
+    <string name="veg_suspect_vitamins_subtitle">ओमेगा-3, EPA, DHA, विटामिन D3 (कोलेकैल्सिफेरॉल)</string>
+    <string name="veg_suspect_vitamins_rel">"सावधानी: ओमेगा-3 (EPA/DHA) आमतौर पर मछली के तेल से और विटामिन D3 भेड़ की ऊन (लैनोलिन) या मछली के तेल से बनता है। वनस्पति/शैवाल स्रोत जांचें।"</string>
+    <string name="veg_suspect_vitamins_sci">EPA/DHA मछली के तेल या शैवाल से, तथा विटामिन D3 लैनोलिन, मछली के लिवर के तेल या लाइकेन से प्राप्त हो सकता है।</string>
+
+    <string name="veg_suspect_flavours_title">संदिग्ध स्रोत वाले फ्लेवर</string>
+    <string name="veg_suspect_flavours_subtitle">प्राकृतिक स्वाद, चिकन फ्लेवर, मांस का फ्लेवर, मछली का फ्लेवर</string>
+    <string name="veg_suspect_flavours_rel">"सावधानी: प्राकृतिक या चिकन/मांस/मछली फ्लेवर में वास्तविक पशु अर्क या शुद्ध शाकाहारी मिश्रण दोनों हो सकते हैं। पैकेट लेबल की पुष्टि करें।"</string>
+    <string name="veg_suspect_flavours_sci">व्यावसायिक फ्लेवरिंग में पशु-जनित अर्क या पूरी तरह वनस्पति/सिंथेटिक सुगंध यौगिक शामिल हो सकते हैं।</string>
 
 </resources>

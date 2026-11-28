@@ -207,11 +207,11 @@
     <string name="swami_narcotics_chip1">નશા મુક્તિ</string>
     <string name="swami_narcotics_chip2">માનસિક પવિત્રતા</string>
 
-    <!-- 5. Animal-derived Additives (E120/E441/E542/E901/E904/E1105) -->
-    <string name="swami_additives_animal_title">E120 / E441 / E542 / E901 / E904 / E1105</string>
-    <string name="swami_additives_animal_subtitle">કાર્માઈન, જિલેટીન, બોન ફોસ્ફેટ, મધમાખીનું મીણ, શેલેક, લાઇસોઝાઇમ</string>
-    <string name="swami_additives_animal_rel">"આ ફૂડ એડિટિવ્સ જીવાતો, મધમાખી, ઈંડા અથવા પ્રાણીજન્ય સ્ત્રોતોમાંથી મેળવવામાં આવતા હોવાથી સ્વામિનારાયણ આહાર સિદ્ધાંતો અનુસાર સ્વીકાર્ય નથી. (શિક્ષાપત્રીમાં પ્રાણીજન્ય આહારના ત્યાગનો સિદ્ધાંત તથા સ્વામિનારાયણ પરંપરાગત માર્ગદર્શન)"</string>
-    <string name="swami_additives_animal_sci">અનુક્રમે કોચિનિયલ જીવાતમાંથી મળતો કુદરતી રંગ, પ્રાણીના કોલાજનમાંથી બનતો જેલિંગ એજન્ટ, પ્રાણીના હાડકાંમાંથી મળતું બોન ફોસ્ફેટ, મધમાખીનું કુદરતી મીણ, લાખની જીવાત દ્વારા ઉત્પન્ન થતું કુદરતી રેઝિન અને ઈંડાના સફેદ ભાગમાંથી મળતું એન્ઝાઇમ.</string>
+    <!-- 5. Animal-derived Additives (E120/E441/E542/E904/E1105) -->
+    <string name="swami_additives_animal_title">E120 / E441 / E542 / E904 / E1105</string>
+    <string name="swami_additives_animal_subtitle">કાર્માઈન, જિલેટીન, બોન ફોસ્ફેટ, શેલેક, લાઇસોઝાઇમ</string>
+    <string name="swami_additives_animal_rel">"આ ફૂડ એડિટિવ્સ જીવાતો, ઈંડા અથવા પ્રાણીજન્ય સ્ત્રોતોમાંથી મેળવવામાં આવતા હોવાથી સ્વામિનારાયણ આહાર સિદ્ધાંતો અનુસાર સ્વીકાર્ય નથી. (શિક્ષાપત્રીમાં પ્રાણીજન્ય આહારના ત્યાગનો સિદ્ધાંત તથા સ્વામિનારાયણ પરંપરાગત માર્ગદર્શન)"</string>
+    <string name="swami_additives_animal_sci">અનુક્રમે કોચિનિયલ જીવાતમાંથી મળતો કુદરતી રંગ, પ્રાણીના કોલાજનમાંથી બનતો જેલિંગ એજન્ટ, પ્રાણીના હાડકાંમાંથી મળતું બોન ફોસ્ફેટ, લાખની જીવાત દ્વારા ઉત્પન્ન થતું કુદરતી રેઝિન અને ઈંડાના સફેદ ભાગમાંથી મળતું એન્ઝાઇમ.</string>
     <string name="swami_additives_animal_chip1">પ્રાણીજન્ય</string>
     <string name="swami_additives_animal_chip2">સંપૂર્ણ ત્યાગ</string>
 
@@ -462,7 +462,7 @@
     <string name="about_diet_jain_desc">કંદમૂળ, મધ કે પ્રાણીજન્ય પદાર્થો નિષેધ.</string>
     <string name="about_diet_swami">સ્વામિનારાયણ</string>
     <string name="about_diet_swami_desc">ડુંગળી, લસણ, માંસ કે માદક દ્રવ્યો નિષેધ.</string>
-    <string name="about_diet_vegan">વીગન</string>
+    <string name="about_diet_vegan">શુદ્ધ શાકાહારી</string>
     <string name="about_diet_vegan_desc">કોઈપણ પ્રાણીજન્ય ઘટકો કે એડિટિવ્સ નહીં.</string>
     <string name="about_diet_custom">કસ્ટમ</string>
     <string name="about_diet_custom_desc">તમારી પોતાની પસંદગી મુજબ ઘટકો બાકાત કરો.</string>
@@ -515,5 +515,46 @@
     <string name="privacy_feature_no_id_desc">નેટવર્ક વિનંતીઓ સાથે કોઈ ઉપકરણ ID અથવા વપરાશકર્તા ટોકન મોકલવામાં આવતું નથી.</string>
     <string name="privacy_verified_badge">ચકાસાયેલ સાત્વિક સ્કેન ગોપનીયતા ધોરણ</string>
     <string name="privacy_version_date">v1.0.0 • છેલ્લે અપડેટ: જુલાઈ ૨૦૨૬</string>
+
+    <!-- Pure Vegetarian Guidelines & Filter Reasons -->
+    <string name="veg_meat_title">માંસ, મરઘી અને પ્રાણીજન્ય ચરબી</string>
+    <string name="veg_meat_subtitle">ગૌમાંસ, ડુક્કર, ઘેટાં, મરઘીનું માંસ, લાર્ડ, ટેલો, માંસનો રસ, એસ્પિક</string>
+    <string name="veg_meat_rel">"શુદ્ધ શાકાહારી આહારમાં સંપૂર્ણપણે નિષેધ છે, કારણ કે તે પ્રાણીઓ અને પક્ષીઓના માંસ, ટિશ્યુ અને ચરબીમાંથી બને છે."</string>
+    <string name="veg_meat_sci">સીધા પ્રાણીઓના માંસ, સ્નાયુઓ, રસ અથવા પ્રાણીના શરીરની ચરબી (લાર્ડ, ટેલો, સુએટ) માંથી મેળવવામાં આવે છે.</string>
+
+    <string name="veg_seafood_title">માછલી, દરિયાઈ જીવો અને અર્ક</string>
+    <string name="veg_seafood_subtitle">માછલીનું તેલ, કોડ લિવર ઓઇલ, ટ્યૂના, સૅલ્મન, ઝીંગા, કરચલો, શેલફિશ, ક્રિલ, કેવિયાર</string>
+    <string name="veg_seafood_rel">"શુદ્ધ શાકાહારી આહારમાં સંપૂર્ણપણે નિષેધ છે, કારણ કે તમામ જળચર જીવો, માછલી અને દરિયાઈ અર્ક માંસાહારી છે."</string>
+    <string name="veg_seafood_sci">દરિયાઈ માછલી, ક્રસ્ટેશિયન (ઝીંગા, કરચલો, લોબસ્ટર), મોલસ્ક (છીપલા, સ્ક્વિડ, ઓક્ટોપસ), માછલીનાં ઈંડાં અથવા કવચમાંથી મળે છે.</string>
+
+    <string name="veg_egg_title">ઈંડું અને ઈંડામાંથી બનેલા ઘટકો</string>
+    <string name="veg_egg_subtitle">ઈંડાનો પાઉડર, સફેદી/જરદી, આલ્બ્યુમિન, લાયસોઝાઇમ (E1105), ઈંડાનું લેસિથિન</string>
+    <string name="veg_egg_rel">"ભારતીય શુદ્ધ શાકાહારી આહારમાં ઈંડું અને તેમાંથી બનેલા પ્રોટીન કે એન્ઝાઇમ સંપૂર્ણપણે નિષેધ છે."</string>
+    <string name="veg_egg_sci">પક્ષીઓના ઈંડા, ઈંડાની સફેદીના પ્રોટીન (ઓવાલ્બ્યુમિન, ઓવોમ્યુકોઇડ, લાયસોઝાઇમ E1105) અને જરદીના લેસિથિનમાંથી મેળવવામાં આવે છે.</string>
+
+    <string name="veg_animal_additives_title">પ્રાણીજન્ય ટિશ્યુ, હાડકાં અને જંતુ એડિટિવ્સ</string>
+    <string name="veg_animal_additives_subtitle">જિલેટિન (E441), કાર્માઇન (E120), હાડકાંનો કોલસો/ફોસ્ફેટ (E542), પ્રાણીજન્ય રેનેટ/પેપ્સિન/કોલેજન</string>
+    <string name="veg_animal_additives_rel">"શુદ્ધ શાકાહારી આહારમાં સંપૂર્ણપણે નિષેધ છે, કારણ કે આ એડિટિવ્સ પ્રાણીની ચામડી, હાડકાં, પેટ, લોહી અથવા જંતુઓમાંથી બનાવવામાં આવે છે."</string>
+    <string name="veg_animal_additives_sci">તેમાં જિલેટિન (E441), કોચીનીલ જંતુનો લાલ રંગ (E120), હાડકાંનું ફોસ્ફેટ (E542), બોન ચાર, પ્રાણીનું લોહીનું પ્લાઝ્મા, કેરાટિન અને પ્રાણીજન્ય એન્ઝાઇમ સામેલ છે.</string>
+
+    <string name="veg_suspect_enzymes_title">શંકાસ્પદ સ્ત્રોતવાળા એન્ઝાઇમ અને પ્રોટીન</string>
+    <string name="veg_suspect_enzymes_subtitle">રેનેટ, પેપ્સિન, આઇસિંગ્લાસ, કોલેજન, આલ્બ્યુમિન, કાઇટિન/કાઇટોસન, ઉત્સેચકો</string>
+    <string name="veg_suspect_enzymes_rel">"સાવધાની: આ ઘટકો ઘણીવાર પ્રાણીના અંગો, માછલી અથવા ક્રસ્ટેશિયન કવચમાંથી મળે છે, જોકે માઇક્રોબાયલ કે ફંગલ વિકલ્પો પણ હોઈ શકે છે. ઉપયોગ પહેલાં સ્ત્રોત ચકાસો."</string>
+    <string name="veg_suspect_enzymes_sci">જ્યાં સુધી સ્પષ્ટપણે માઇક્રોબાયલ, ફંગલ અથવા વનસ્પતિ-આધારિત પ્રમાણિત ન હોય, ત્યાં સુધી તે પ્રાણી કે દરિયાઈ જીવોમાંથી હોઈ શકે છે.</string>
+
+    <string name="veg_suspect_additives_title">શંકાસ્પદ સ્ત્રોતવાળા ઇમલ્સિફાયર અને E-કોડ</string>
+    <string name="veg_suspect_additives_subtitle">E322, E422, E470/E470b, E471, E472, E475, E570, E627, E631, E635, E920 (એલ-સિસ્ટીન)</string>
+    <string name="veg_suspect_additives_rel">"સાવધાની: આ એડિટિવ્સ વનસ્પતિ તેલ અથવા આથવણ ઉપરાંત પ્રાણીની ચરબી, પીંછા, માંસ કે માછલીમાંથી પણ બની શકે છે. શાકાહારી સ્ત્રોતની ખાતરી કરો."</string>
+    <string name="veg_suspect_additives_sci">ફેટી એસિડ એસ્ટર (E470-E475, E570, E422), રિબોન્યુક્લિયોટાઇડ્સ (E627, E631, E635), લેસિથિન (E322) અને એલ-સિસ્ટીન (E920) વનસ્પતિ કે પ્રાણી બંને સ્ત્રોતમાંથી બની શકે છે.</string>
+
+    <string name="veg_suspect_vitamins_title">શંકાસ્પદ સ્ત્રોતવાળા વિટામિન અને ઓમેગા-3</string>
+    <string name="veg_suspect_vitamins_subtitle">ઓમેગા-3, EPA, DHA, વિટામિન D3 (કોલેકેલ્સિફેરોલ)</string>
+    <string name="veg_suspect_vitamins_rel">"સાવધાની: ઓમેગા-3 (EPA/DHA) સામાન્ય રીતે માછલીના તેલમાંથી અને વિટામિન D3 ઘેટાંના ઊન (લેનોલિન) અથવા માછલીના તેલમાંથી બને છે. વનસ્પતિ/શેવાળ સ્ત્રોત ચકાસો."</string>
+    <string name="veg_suspect_vitamins_sci">EPA/DHA માછલીના તેલ અથવા શેવાળમાંથી, અને વિટામિન D3 લેનોલિન, માછલીના લિવરના તેલ અથવા લાઇકેનમાંથી મળી શકે છે.</string>
+
+    <string name="veg_suspect_flavours_title">શંકાસ્પદ સ્ત્રોતવાળા ફ્લેવર</string>
+    <string name="veg_suspect_flavours_subtitle">કુદરતી સ્વાદવર્ધક પદાર્થો, ચિકન ફ્લેવર, માંસનો સ્વાદ, માછલીનો સ્વાદ</string>
+    <string name="veg_suspect_flavours_rel">"સાવધાની: કુદરતી અથવા ચિકન/માંસ/માછલીના સ્વાદમાં વાસ્તવિક પ્રાણીજન્ય અર્ક અથવા શાકાહારી ફ્લેવરિંગ બંને હોઈ શકે છે. પેકેટ પર સ્ત્રોત ચકાસો."</string>
+    <string name="veg_suspect_flavours_sci">વ્યાવસાયિક ફ્લેવરિંગમાં પ્રાણીજન્ય અર્ક અથવા સંપૂર્ણપણે વનસ્પતિ/સિન્થેટિક સુગંધ તત્વો હોઈ શકે છે.</string>
 
 </resources>
