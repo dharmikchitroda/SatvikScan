@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SatvikScan - Student Innovation & Project Development Report</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Noto+Sans+Gujarati:wght@400;600;700&display=swap');
+  
+  @page {
+    size: A4;
+    margin: 16mm 14mm 16mm 14mm;
+  }
+  
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Gujarati', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #1e293b;
+    line-height: 1.6;
+    margin: 0;
+    padding: 24px;
+    background: #f8fafc;
+  }
+
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 50px 55px;
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.06);
+    border: 1px solid #e2e8f0;
+  }
+
+  .print-btn-bar {
+    position: sticky;
+    top: 14px;
+    text-align: right;
+    margin-bottom: 24px;
+    z-index: 100;
+  }
+
+  .print-btn {
+    background: linear-gradient(135deg, #15803d, #16a34a);
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(22, 163, 74, 0.35);
+    transition: all 0.2s ease;
+  }
+
+  .print-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(22, 163, 74, 0.45);
+  }
+
+  .header {
+    border-bottom: 3px solid #16a34a;
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+  }
+
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .brand h1 {
+    margin: 0;
+    color: #15803d;
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .brand h2 {
+    margin: 6px 0 0 0;
+    color: #475569;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    padding: 0;
+  }
+
+  .badge {
+    background: #ecfdf5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+    padding: 8px 16px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 12.5px;
+    text-align: right;
+    line-height: 1.4;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 20px;
+    background: #f8fafc;
+    padding: 20px 24px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    margin: 24px 0;
+    font-size: 13.5px;
+  }
+
+  .meta-item strong {
+    color: #0f172a;
+    display: inline-block;
+    width: 155px;
+  }
+
+  .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 24px 0 32px 0;
+  }
+
+  .stat-box {
+    background: linear-gradient(180deg, #ffffff 0%, #f0fdf4 100%);
+    border: 1px solid #bbf7d0;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+  }
+
+  .stat-box .number {
+    font-size: 28px;
+    font-weight: 800;
+    color: #15803d;
+  }
+
+  .stat-box .label {
+    font-size: 12px;
+    color: #166534;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 4px;
+  }
+
+  h2.section-title {
+    color: #0f172a;
+    font-size: 20px;
+    font-weight: 800;
+    margin-top: 38px;
+    margin-bottom: 14px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+  }
+
+  h2.section-title::before {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 20px;
+    background: #16a34a;
+    border-radius: 4px;
+    margin-right: 10px;
+  }
+
+  h3 {
+    color: #1e293b;
+    font-size: 15.5px;
+    font-weight: 700;
+    margin-top: 20px;
+    margin-bottom: 8px;
+  }
+
+  p, li {
+    font-size: 14px;
+    color: #334155;
+    line-height: 1.65;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin: 8px 0;
+  }
+
+  li {
+    margin-bottom: 5px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0;
+    font-size: 13px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+  }
+
+  th {
+    background: #0f172a;
+    color: #ffffff;
+    text-align: left;
+    padding: 10px 14px;
+    font-weight: 600;
+  }
+
+  td {
+    border-bottom: 1px solid #e2e8f0;
+    padding: 10px 14px;
+    vertical-align: top;
+  }
+
+  tr:nth-child(even) td {
+    background: #f8fafc;
+  }
+
+  .card {
+    background: #f0fdf4;
+    border-left: 4px solid #16a34a;
+    padding: 16px 20px;
+    margin: 18px 0;
+    border-radius: 0 10px 10px 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+  }
+
+  .img-showcase {
+    text-align: center;
+    margin: 20px 0 10px 0;
+    background: #fafaf9;
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+  }
+
+  .img-showcase img {
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+
+  .fig-caption {
+    font-size: 12px;
+    color: #64748b;
+    text-align: center;
+    font-style: italic;
+    margin-top: 8px;
+    margin-bottom: 18px;
+  }
+
+  .signatures {
+    margin-top: 55px;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 30px;
+    border-top: 1px dashed #cbd5e1;
+  }
+
+  .sign-box {
+    text-align: center;
+    width: 220px;
+  }
+
+  .sign-line {
+    border-top: 1.5px solid #0f172a;
+    margin-top: 60px;
+    padding-top: 6px;
+    font-weight: 700;
+    font-size: 13px;
+  }
+
+  .quote-box {
+    background: linear-gradient(135deg, #15803d, #166534);
+    color: white;
+    padding: 22px;
+    border-radius: 12px;
+    text-align: center;
+    margin: 26px 0;
+  }
+
+  .quote-box p {
+    color: white;
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+  }
+
+  @media print {
+    body {
+      background: white;
+      padding: 0;
+    }
+    .container {
+      box-shadow: none;
+      border: none;
+      padding: 0;
+      max-width: 100%;
+    }
+    .print-btn-bar {
+      display: none;
+    }
+    h2.section-title {
+      page-break-after: avoid;
+    }
+    .img-showcase {
+      page-break-inside: avoid;
+    }
+    table, tr {
+      page-break-inside: avoid;
+    }
+    .signatures {
+      page-break-inside: avoid;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="print-btn-bar">
+    <button class="print-btn" onclick="window.print()">🖨️ One-Click Print / Download PDF</button>
+  </div>
+
+  <div class="header">
+    <div class="header-top">
+      <div class="brand">
+        <img src="logo.png" alt="Logo" style="height: 48px; border-radius: 10px;">
+        <div>
+          <h1>SATVIKSCAN</h1>
+          <h2>From a Real-Life Dietary Challenge to a Technology-Driven Innovation</h2>
+        </div>
+      </div>
+      <div class="badge">
+        GMIU Innovation Project<br>
+        <strong>AY 2026–2027</strong>
+      </div>
+    </div>
+  </div>
+
+  <div class="meta-grid">
+    <div class="meta-item"><strong>Project Name:</strong> SatvikScan</div>
+    <div class="meta-item"><strong>Application ID:</strong> <code>com.satvikscan.app</code></div>
+    <div class="meta-item"><strong>Lead Developer:</strong> Dharmik Chitroda</div>
+    <div class="meta-item"><strong>Programme:</strong> B.Tech – Computer Science & Engineering</div>
+    <div class="meta-item"><strong>Institution:</strong> Gyanmanjari Innovative University (GMIU)</div>
+    <div class="meta-item"><strong>Submitted To:</strong> Head of Department (HOD) & Innovation Dept.</div>
+    <div class="meta-item"><strong>Project Started:</strong> April 2026</div>
+    <div class="meta-item"><strong>Current Status:</strong> Production Release Prepared (API Level 36)</div>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-box">
+      <div class="number">2,500+</div>
+      <div class="label">Independent Product Entries</div>
+    </div>
+    <div class="stat-box">
+      <div class="number">3 Diets</div>
+      <div class="label">Jain, Swaminarayan, Custom</div>
+    </div>
+    <div class="stat-box">
+      <div class="number">3 Languages</div>
+      <div class="label">Gujarati, Hindi, English</div>
+    </div>
+  </div>
+
+  <h2 class="section-title">1. Executive Summary</h2>
+  <p>
+    Packaged food products contain ingredient information that can be difficult for consumers to interpret. For people following specific religious dietary practices, identifying ingredients such as onion, garlic, gelatin, certain animal-derived additives, and other restricted substances can require careful examination of product labels.
+  </p>
+  <p>
+    <strong>SatvikScan</strong> is an Android application developed to make packaged-food ingredient checking easier and more accessible. It combines barcode scanning, ingredient-label text recognition (OCR), configurable dietary rules, and product information to help users evaluate food products according to their selected dietary preferences.
+  </p>
+  <p>The application is designed around three dietary modes:</p>
+  <ul>
+    <li><strong>Jain Diet Mode:</strong> Helps identify ingredients restricted under the selected Jain dietary guidelines (root vegetables, honey, animal fats).</li>
+    <li><strong>Swaminarayan Diet Mode:</strong> Helps identify ingredients restricted under the selected Swaminarayan dietary guidelines (onion, garlic, eggs, and non-veg derivatives).</li>
+    <li><strong>Custom Diet Mode:</strong> Allows users to configure their own ingredient restrictions and allergen preferences.</li>
+  </ul>
+  <p>
+    An important development milestone has been the creation of an independent food product database. Approximately <strong>2,500 product entries have been added</strong>, and manual ingredient verification is ongoing. Firebase Firestore is used for cloud-based product information, while Room with SQLite supports local application data.
+  </p>
+
+  <div class="img-showcase">
+    <img src="banner.png" alt="App Banner" style="max-height: 220px;">
+    <div class="fig-caption">Figure 1. SatvikScan official banner and design identity.</div>
+  </div>
+
+  <h2 class="section-title">2. Problem Identification and Origin of the Idea</h2>
+  <h3>2.1 The Real-Life Challenge</h3>
+  <p>
+    The idea for SatvikScan originated in April 2026 from practical experiences in Bhavnagar supermarkets. Checking packaged-food labels is challenging when consumers need to identify specific ingredients:
+  </p>
+  <ul>
+    <li>Some ingredients and emulsifiers are derived from animal sources.</li>
+    <li>Gelatin and certain additives require close examination of their source.</li>
+    <li>Onion and garlic extracts frequently appear in packaged foods under technical terminology.</li>
+    <li>Cryptic E-numbers (e.g., E120, E441, E631) mask food additives from everyday buyers.</li>
+    <li>Most ingredient labels are printed solely in English, creating barriers for Gujarati speakers.</li>
+  </ul>
+
+  <h3>2.2 The Idea</h3>
+  <div class="card">
+    <p style="margin:0; font-weight: 700; color: #166534; font-size: 14.5px;">
+      "Can an Android application make packaged-food ingredient checking easier through instant scanning and transparent dietary information?"
+    </p>
+  </div>
+  <p>The objective was to develop an Android application that could:</p>
+  <ol>
+    <li>Scan a product barcode in real time.</li>
+    <li>Recognise printed ingredient information through OCR when no barcode exists.</li>
+    <li>Evaluate identified ingredients against a selected dietary preference (Jain / Swaminarayan).</li>
+    <li>Explain why an ingredient may be restricted with both religious and scientific insights.</li>
+    <li>Support users natively in Gujarati, Hindi, or English.</li>
+  </ol>
+
+  <h2 class="section-title">3. Research, Guidance and Dietary Approach</h2>
+  <p>
+    The development of SatvikScan required more than writing code. It involved understanding the dietary considerations relevant to the communities the application aims to support. During the project, religious guidance was received from:
+  </p>
+  <ul>
+    <li><strong>Jain Sadhu guidance</strong> associated with Palitana.</li>
+    <li><strong>Swaminarayan Sant guidance</strong> associated with Sarangpur.</li>
+  </ul>
+  <p>
+    This guidance helped inform the understanding of relevant dietary practices and the importance of treating ingredient restrictions carefully.
+  </p>
+  <p>
+    <strong>Important Scope:</strong> SatvikScan is an informational decision-support application. Its results should not be treated as a formal religious certification or a substitute for guidance from a user's own religious authority.
+  </p>
+
+  <div class="img-showcase">
+    <img src="diet_features_banner.png" alt="Diet Modes" style="max-height: 180px;">
+    <div class="fig-caption">Figure 2. Configurable dietary modes: Jain, Swaminarayan, and Custom.</div>
+  </div>
+
+  <h2 class="section-title">4. Core Innovation and Key Capabilities</h2>
+  <h3>4.1 Barcode-Based Product Scanning</h3>
+  <p>Users can scan a packaged product's barcode using the device camera. The application uses Google ML Kit barcode-scanning capabilities for instant product lookup.</p>
+
+  <h3>4.2 Ingredient Label Recognition Using OCR</h3>
+  <p>When barcode-based product information is unavailable or unlisted, users can capture the printed ingredient label. CameraX text recognition extracts the text and evaluates it against dietary rules.</p>
+
+  <h3>4.3 Color-Coded Dietary Evaluation</h3>
+  <p>Results are categorized into clean visual cards: Green for Satvik/Compliant, Red for Prohibited/Avoid, and Yellow for Warning.</p>
+
+  <div class="img-showcase">
+    <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+      <img src="safe_foodpacket.png" alt="Safe Food" style="max-height: 150px;">
+      <img src="avoid_foodpacket.png" alt="Avoid Food" style="max-height: 150px;">
+    </div>
+    <div class="fig-caption">Figures 3 & 4. Instant Satvik (Compliant) and Avoid (Prohibited) evaluation verdicts.</div>
+  </div>
+
+  <h2 class="section-title">5. Major Features of SatvikScan</h2>
+  
+  <h3>A. Smart Food Scanning</h3>
+  <ul>
+    <li><strong>Barcode Scanner:</strong> Rapid packaged-food scanning via Google ML Kit.</li>
+    <li><strong>Ingredient Label OCR:</strong> Live camera reader for printed ingredient lists.</li>
+    <li><strong>Gallery Scanning:</strong> Supports scanning barcodes or labels from photos.</li>
+    <li><strong>Camera Controls:</strong> In-app torch/flashlight toggle and tap-to-focus.</li>
+    <li><strong>OCR Fallback:</strong> Instant path to photograph ingredients when barcodes are missing.</li>
+  </ul>
+
+  <h3>B. Dietary Intelligence</h3>
+  <ul>
+    <li><strong>Jain Diet Mode:</strong> Strict evaluation against root vegetables, honey, animal fats, and fermentation.</li>
+    <li><strong>Swaminarayan Diet Mode:</strong> Strict exclusion of onion, garlic, eggs, and non-veg derivatives.</li>
+    <li><strong>Custom Diet Mode:</strong> Allows users to add personal ingredient exclusions.</li>
+    <li><strong>Allergen Filters:</strong> Dairy, gluten, peanuts, eggs, soy, mustard, and tree nuts.</li>
+    <li><strong>E-number Detection:</strong> Identifies 500+ food additives (e.g., E120 Carmine, E441 Gelatin).</li>
+    <li><strong>Dual Explanations:</strong> Discloses both religious and scientific reasoning for flagged items.</li>
+  </ul>
+
+  <h3>C. Dietary Knowledge & History</h3>
+  <ul>
+    <li><strong>Dietary Knowledge Hub (Diet Gyan):</strong> Explanations of dietary rules and food philosophy.</li>
+    <li><strong>Downloadable Infographics:</strong> Save Diet Gyan cards directly to the phone gallery.</li>
+    <li><strong>Daily Dietary Tips:</strong> Interactive "Did You Know?" food awareness cards on Home screen.</li>
+    <li><strong>Offline Scan History:</strong> Uses Room SQLite database for zero-internet scan retrieval.</li>
+    <li><strong>History Search & Filters:</strong> Search past scans by product name or filter by Satvik/Avoid.</li>
+    <li><strong>Multilingual Support:</strong> Complete localization in Gujarati (ગુજરાતી), Hindi, and English.</li>
+    <li><strong>Zero Mandatory Login:</strong> 100% private, no phone number or account required.</li>
+  </ul>
+
+  <div class="img-showcase">
+    <img src="banner_2.png" alt="Features Banner" style="max-height: 200px;">
+    <div class="fig-caption">Figure 5. Comprehensive dietary intelligence and awareness features.</div>
+  </div>
+
+  <h2 class="section-title">6. Independent Food Product Database: A Major Milestone</h2>
+  <p>
+    One of the central engineering challenges was the coverage and quality of Indian packaged-food databases. Third-party APIs frequently lack regional snacks and local manufacturer data.
+  </p>
+  <div class="card">
+    <p style="margin: 0; font-weight: 700; color: #166534;">Database Milestone Highlights:</p>
+    <ul style="margin-top: 8px;">
+      <li>Approximately <strong>2,500 product entries added</strong> to Firebase Firestore.</li>
+      <li>Local Room SQLite database for lightning-fast on-device caching.</li>
+      <li>Manual verification against physical packaging and ingredient lists is ongoing.</li>
+      <li>Hybrid fallback cascade: <code>Local Room Cache</code> ➔ <code>Firestore Verified DB</code> ➔ <code>OpenFoodFacts</code>.</li>
+    </ul>
+  </div>
+
+  <h2 class="section-title">7. Technology Stack and Development Approach</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 30%;">Technology</th>
+        <th style="width: 70%;">Purpose in SatvikScan</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Kotlin 2.0+</strong></td>
+        <td>Primary modern native Android development language</td>
+      </tr>
+      <tr>
+        <td><strong>Jetpack Compose</strong></td>
+        <td>Declarative Material Design 3 user interface toolkit</td>
+      </tr>
+      <tr>
+        <td><strong>MVVM Architecture</strong></td>
+        <td>Clean separation of UI, ViewModel, and Repository layers</td>
+      </tr>
+      <tr>
+        <td><strong>CameraX</strong></td>
+        <td>Camera integration with real-time frame analysis and lifecycle awareness</td>
+      </tr>
+      <tr>
+        <td><strong>Google ML Kit</strong></td>
+        <td>High-accuracy Barcode Vision and on-device Text OCR</td>
+      </tr>
+      <tr>
+        <td><strong>Android Room DB</strong></td>
+        <td>Persistent local SQLite storage for offline caching and history</td>
+      </tr>
+      <tr>
+        <td><strong>Firebase Firestore</strong></td>
+        <td>Cloud-based curated and verified 2,500+ product database</td>
+      </tr>
+      <tr>
+        <td><strong>Retrofit 2 & Moshi</strong></td>
+        <td>REST API network client for secondary global data lookup</td>
+      </tr>
+      <tr>
+        <td><strong>Coroutines & Flow</strong></td>
+        <td>Asynchronous operations and reactive data streams</td>
+      </tr>
+      <tr>
+        <td><strong>Target SDK 36</strong></td>
+        <td>Google Play API Level 36 compliance with ProGuard/R8 code hardening</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 class="section-title">8. Development Journey (April 2026 – Present)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 32%;">Development Stage</th>
+        <th style="width: 68%;">Main Activities & Milestones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>April 2026 (Ideation)</strong></td>
+        <td>Supermarket field research in Bhavnagar; defined core problem and scope.</td>
+      </tr>
+      <tr>
+        <td><strong>May 2026 (UI/UX Engineering)</strong></td>
+        <td>Built native UI with Jetpack Compose & Material 3; designed high-contrast typography.</td>
+      </tr>
+      <tr>
+        <td><strong>June 2026 (Vision & ML Kit)</strong></td>
+        <td>Integrated Google ML Kit Barcode Vision & CameraX OCR scanner pipeline.</td>
+      </tr>
+      <tr>
+        <td><strong>July 2026 (Room DB & i18n)</strong></td>
+        <td>Integrated Room SQLite database; authored native strings in Gujarati and Hindi.</td>
+      </tr>
+      <tr>
+        <td><strong>August 2026 (Cloud Database)</strong></td>
+        <td>Built independent Firebase Firestore product database reaching 2,500 entries.</td>
+      </tr>
+      <tr>
+        <td><strong>Sept–Oct 2026 (Diet Gyan)</strong></td>
+        <td>Added Diet Gyan educational guide, infographic export, and custom exclusions.</td>
+      </tr>
+      <tr>
+        <td><strong>Nov 2026 (Hardening & Release)</strong></td>
+        <td>Obfuscated release with ProGuard/R8, upgraded to API Level 36, and generated signed AAB.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="img-showcase">
+    <img src="spash3image.png" alt="Development Milestone" style="max-height: 200px;">
+    <div class="fig-caption">Figure 6. Development journey, architecture milestones, and release readiness.</div>
+  </div>
+
+  <h2 class="section-title">9. Privacy, Ethics and Social Relevance</h2>
+  <ul>
+    <li><strong>Zero Tracking Guarantee:</strong> No logins, email addresses, or phone numbers collected.</li>
+    <li><strong>Offline Resilience:</strong> Fully functional in grocery store basements with zero cellular connectivity.</li>
+    <li><strong>Empowering Gujarati Speakers:</strong> Translates complex industrial food chemistry into accessible mother-tongue guidance.</li>
+  </ul>
+
+  <h2 class="section-title">10. Acknowledgements</h2>
+  <p>
+    SatvikScan is an independently developed innovation by Dharmik Chitroda. Sincere gratitude is extended to mentors, faculty, developers, and religious guides who supported this vision:
+  </p>
+  
+  <h3>Faculty & Academic Guidance</h3>
+  <ul>
+    <li><strong>Prof. Dhaval Sir</strong> – Head of Department (HOD)</li>
+    <li><strong>Devdatta Sir</strong> – Faculty Guidance & Mentorship</li>
+  </ul>
+
+  <h3>Industry & Senior Android Developers</h3>
+  <ul>
+    <li><strong>Ishan Vaghani</strong> (Senior Android Developer)</li>
+    <li><strong>Mehul Doshi</strong> (Senior Android Developer)</li>
+    <li><strong>Ruhitbhai (Jio)</strong></li>
+  </ul>
+
+  <h3>Friends & Field Testers</h3>
+  <ul>
+    <li><strong>Boricha Milan</strong></li>
+    <li><strong>Arjun Parmar</strong></li>
+  </ul>
+
+  <h3>Religious Guidance</h3>
+  <ul>
+    <li><strong>Jain Sadhu guidance</strong> associated with Palitana.</li>
+    <li><strong>Swaminarayan Sant guidance</strong> associated with Sarangpur.</li>
+  </ul>
+
+  <div class="quote-box">
+    <p>
+      "SatvikScan is not only an Android application; it is an ongoing student innovation effort focused on solving a practical consumer problem through technology."
+    </p>
+  </div>
+
+  <div class="signatures">
+    <div class="sign-box">
+      <div class="sign-line">Dharmik Chitroda<br><small>Student Innovator & Developer<br>B.Tech – CSE, GMIU</small></div>
+    </div>
+    <div class="sign-box">
+      <div class="sign-line">Devdatta Sir<br><small>Faculty Guide<br>GMIU Bhavnagar</small></div>
+    </div>
+    <div class="sign-box">
+      <div class="sign-line">Prof. Dhaval Sir<br><small>Head of Department (HOD)<br>Computer Engineering, GMIU</small></div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
