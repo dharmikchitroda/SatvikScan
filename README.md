@@ -5,7 +5,7 @@
 
 SatvikScan is an Android app that helps people following **Jain, Swaminarayan, and other personal dietary practices** check packaged-food ingredients more conveniently.
 
-> **Status:** Google Play Closed Testing — not publicly released yet.
+> **Status:** Google Play 
 
 ## Why I Built It
 
