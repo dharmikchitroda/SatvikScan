@@ -9,13 +9,13 @@ import androidx.camera.core.ExperimentalGetImage
 import androidx.camera.core.ImageAnalysis
 import androidx.camera.core.ImageProxy
 import com.satvikscan.app.R
-import com.satvikscan.app.viewmodel.SatvikViewModel
+import com.satvikscan.app.ui.scan.ScanViewModel
 import com.google.mlkit.vision.barcode.BarcodeScannerOptions
 import com.google.mlkit.vision.barcode.BarcodeScanning
 import com.google.mlkit.vision.barcode.common.Barcode
 import com.google.mlkit.vision.common.InputImage
 
-class BarcodeAnalyzer(private val viewModel: SatvikViewModel, private val context: Context) :
+class BarcodeAnalyzer(private val viewModel: ScanViewModel, private val context: Context) :
     ImageAnalysis.Analyzer {
 
     // configuration/settings of barcode scanner with supported formats to improve performance

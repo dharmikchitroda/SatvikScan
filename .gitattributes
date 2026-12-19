@@ -1,0 +1,5 @@
+# Mark Gradle wrapper scripts as vendored tooling so GitHub doesn't show "Batchfile"
+gradlew.bat linguist-vendored
+gradlew linguist-vendored
+*.bat linguist-vendored
+

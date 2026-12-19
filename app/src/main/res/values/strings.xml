@@ -479,7 +479,7 @@
     <string name="about_feature_multilingual_desc">Full app experience available in English, Hindi, and Gujarati.</string>
     <string name="about_feature_privacy">Privacy-focused</string>
     <string name="about_feature_privacy_desc">Your food-checking experience stays simple and private.</string>
-    <string name="about_version">Version 1.0.0</string>
+    <string name="about_version">Version 1.3</string>
     <string name="about_footer">Made with ♥ for mindful food choices</string>
     <string name="about_privacy_policy">Privacy Policy</string>
     <string name="about_contact_support">Contact Support</string>
@@ -514,7 +514,7 @@
     <string name="privacy_feature_no_id_title">No Tracking Identifiers</string>
     <string name="privacy_feature_no_id_desc">No device ID or user tracking token is sent with network requests.</string>
     <string name="privacy_verified_badge">VERIFIED SATVIKSCAN PRIVACY STANDARD</string>
-    <string name="privacy_version_date">v1.0.0 • Last updated: July 2026</string>
+    <string name="privacy_version_date">v1.3 • Last updated: December 2026</string>
 
     <!-- Pure Vegetarian Guidelines & Filter Reasons -->
     <string name="veg_meat_title">Meat, Poultry &amp; Animal Fat</string>
@@ -533,9 +533,9 @@
     <string name="veg_egg_sci">Derived from bird eggs, including egg white proteins (ovalbumin, ovomucoid, lysozyme E1105) and egg yolk phospholipids (egg lecithin).</string>
 
     <string name="veg_animal_additives_title">Animal Tissue, Bone &amp; Insect Additives</string>
-    <string name="veg_animal_additives_subtitle">Gelatin (E441), Carmine (E120), Bone Char/Meal/Phosphate (E542), Animal Rennet/Pepsin/Collagen/Keratin</string>
+    <string name="veg_animal_additives_subtitle">Gelatin (E441), Carmine (E120), Beeswax (E901), Shellac (E904), Bone Char/Meal/Phosphate (E542)</string>
     <string name="veg_animal_additives_rel">"Strictly avoided in a Pure Vegetarian diet because these additives are extracted from animal skin, bones, stomachs, blood, or insects."</string>
-    <string name="veg_animal_additives_sci">Includes collagen/gelatin (E441), cochineal insect dye (E120), bone-derived phosphate (E542), bone char, animal blood plasma, keratin, elastin, and animal-derived enzymes.</string>
+    <string name="veg_animal_additives_sci">Includes collagen/gelatin (E441), cochineal insect dye (E120), beeswax (E901), lac insect shellac (E904), bone-derived phosphate (E542), bone char, animal blood plasma, keratin, elastin, and animal-derived enzymes.</string>
 
     <string name="veg_suspect_enzymes_title">Source-Uncertain Enzymes &amp; Proteins</string>
     <string name="veg_suspect_enzymes_subtitle">Rennet, Pepsin, Isinglass, Collagen, Albumin, Chitin/Chitosan, Enzymes</string>

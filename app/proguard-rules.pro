@@ -26,3 +26,14 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# Keep SatvikScan data models (Gson / OpenFoodFacts / Room)
+-keep class com.satvikscan.app.data.model.** { *; }
+-keep class com.satvikscan.app.data.Local.** { *; }
+
+# Gson annotations & generic types
+-keepattributes Signature
+-keepattributes *Annotation*
+-keepclassmembers,allowobfuscation class * {
+    @com.google.gson.annotations.SerializedName <fields>;
+}

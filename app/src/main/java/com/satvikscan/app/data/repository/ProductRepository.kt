@@ -1,7 +1,7 @@
 package com.satvikscan.app.data.repository
 
 import android.util.Log
-import com.satvikscan.app.Api_Calling.ApiService
+import com.satvikscan.app.data.remote.ApiService
 import com.satvikscan.app.data.model.Product
 import com.satvikscan.app.data.model.ProductResponse
 import com.google.firebase.firestore.DocumentSnapshot

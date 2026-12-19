@@ -480,7 +480,7 @@
     <string name="about_feature_multilingual_desc">सभी के लिए आसान समझ हेतु अंग्रेजी, हिंदी और गुजराती में पूर्ण अनुभव।</string>
     <string name="about_feature_privacy">गोपनीयता-केंद्रित</string>
     <string name="about_feature_privacy_desc">आपका भोजन जांचने का अनुभव सरल और निजी रहता है।</string>
-    <string name="about_version">संस्करण 1.0.0</string>
+    <string name="about_version">संस्करण 1.3</string>
     <string name="about_footer">सचेत भोजन विकल्पों के लिए ♥ से बनाया गया</string>
     <string name="about_privacy_policy">गोपनीयता नीति</string>
     <string name="about_contact_support">सहायता संपर्क</string>
@@ -515,7 +515,7 @@
     <string name="privacy_feature_no_id_title">कोई ट्रैकिंग पहचानकर्ता नहीं</string>
     <string name="privacy_feature_no_id_desc">नेटवर्क अनुरोधों के साथ कोई डिवाइस आईडी या ट्रैकिंग टोकन नहीं भेजा जाता।</string>
     <string name="privacy_verified_badge">सत्यापित सात्विक स्कैन गोपनीयता मानक</string>
-    <string name="privacy_version_date">v1.0.0 • अंतिम अपडेट: जुलाई 2026</string>
+    <string name="privacy_version_date">v1.3 • अंतिम अपडेट: दिसंबर 2026</string>
 
     <!-- Pure Vegetarian Guidelines & Filter Reasons -->
     <string name="veg_meat_title">मांस, मुर्गी और पशु चर्बी</string>
@@ -534,9 +534,9 @@
     <string name="veg_egg_sci">पक्षियों के अंडे, अंडे की सफेदी के प्रोटीन (ओवाल्ब्यूमिन, ओवोम्यूकोइड, लाइसोजाइम E1105) और जर्दी के लेसिथिन से प्राप्त।</string>
 
     <string name="veg_animal_additives_title">पशु ऊतक, हड्डी और कीट आधारित एडिटिव्स</string>
-    <string name="veg_animal_additives_subtitle">जिलेटिन (E441), कारमाइन (E120), अस्थि कोयला/फॉस्फेट (E542), पशु रेनेट/पेप्सिन/कोलेजन</string>
+    <string name="veg_animal_additives_subtitle">जिलेटिन (E441), कारमाइन (E120), मोम (E901), शेलैक (E904), बोन चार/फॉस्फेट (E542)</string>
     <string name="veg_animal_additives_rel">"शुद्ध शाकाहारी आहार में पूरी तरह वर्जित, क्योंकि ये एडिटिव्स पशुओं की त्वचा, हड्डियों, पेट, रक्त या कीड़ों से निकाले जाते हैं।"</string>
-    <string name="veg_animal_additives_sci">इसमें जिलेटिन (E441), कोचीनील कीट रंग (E120), हड्डियों का फॉस्फेट (E542), बोन चार, पशु रक्त प्लाज़्मा, केराटिन और पशु एंजाइम शामिल हैं।</string>
+    <string name="veg_animal_additives_sci">इसमें जिलेटिन (E441), कोचीनील कीट रंग (E120), मधुमक्खी मोम (E901), लाख कीट शेलैक (E904), हड्डियों का फॉस्फेट (E542), बोन चार, पशु रक्त प्लाज़्मा, केराटिन और पशु एंजाइम शामिल हैं।</string>
 
     <string name="veg_suspect_enzymes_title">संदिग्ध स्रोत वाले एंजाइम और प्रोटीन</string>
     <string name="veg_suspect_enzymes_subtitle">रेनेट, पेप्सिन, आइसिंग्लास, कोलेजन, एल्ब्यूमिन, काइटिन/काइटोसन, एंजाइम</string>

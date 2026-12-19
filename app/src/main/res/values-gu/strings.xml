@@ -479,7 +479,7 @@
     <string name="about_feature_multilingual_desc">સરળ સમજ માટે અંગ્રેજી, હિન્દી અને ગુજરાતીમાં સંપૂર્ણ અનુભવ ઉપલબ્ધ.</string>
     <string name="about_feature_privacy">ગોપનીયતા-કેન્દ્રિત</string>
     <string name="about_feature_privacy_desc">તમારો ખોરાક તપાસવાનો અનુભવ સરળ અને ખાનગી રહે છે.</string>
-    <string name="about_version">આવૃત્તિ 1.0.0</string>
+    <string name="about_version">આવૃત્તિ 1.3</string>
     <string name="about_footer">સભાન આહાર પસંદગીઓ માટે ♥ સાથે બનાવેલ</string>
     <string name="about_privacy_policy">ગોપનીયતા નીતિ</string>
     <string name="about_contact_support">સહાય માટે સંપર્ક કરો</string>
@@ -514,7 +514,7 @@
     <string name="privacy_feature_no_id_title">કોઈ ટ્રેકિંગ ઓળખકર્તા નથી</string>
     <string name="privacy_feature_no_id_desc">નેટવર્ક વિનંતીઓ સાથે કોઈ ઉપકરણ ID અથવા વપરાશકર્તા ટોકન મોકલવામાં આવતું નથી.</string>
     <string name="privacy_verified_badge">ચકાસાયેલ સાત્વિક સ્કેન ગોપનીયતા ધોરણ</string>
-    <string name="privacy_version_date">v1.0.0 • છેલ્લે અપડેટ: જુલાઈ ૨૦૨૬</string>
+    <string name="privacy_version_date">v1.3 • છેલ્લે અપડેટ: ડિસેમ્બર ૨૦૨૬</string>
 
     <!-- Pure Vegetarian Guidelines & Filter Reasons -->
     <string name="veg_meat_title">માંસ, મરઘી અને પ્રાણીજન્ય ચરબી</string>
@@ -533,9 +533,9 @@
     <string name="veg_egg_sci">પક્ષીઓના ઈંડા, ઈંડાની સફેદીના પ્રોટીન (ઓવાલ્બ્યુમિન, ઓવોમ્યુકોઇડ, લાયસોઝાઇમ E1105) અને જરદીના લેસિથિનમાંથી મેળવવામાં આવે છે.</string>
 
     <string name="veg_animal_additives_title">પ્રાણીજન્ય ટિશ્યુ, હાડકાં અને જંતુ એડિટિવ્સ</string>
-    <string name="veg_animal_additives_subtitle">જિલેટિન (E441), કાર્માઇન (E120), હાડકાંનો કોલસો/ફોસ્ફેટ (E542), પ્રાણીજન્ય રેનેટ/પેપ્સિન/કોલેજન</string>
+    <string name="veg_animal_additives_subtitle">જિલેટિન (E441), કાર્માઇન (E120), મીણ (E901), શેલેક (E904), બોન ચાર/ફોસ્ફેટ (E542)</string>
     <string name="veg_animal_additives_rel">"શુદ્ધ શાકાહારી આહારમાં સંપૂર્ણપણે નિષેધ છે, કારણ કે આ એડિટિવ્સ પ્રાણીની ચામડી, હાડકાં, પેટ, લોહી અથવા જંતુઓમાંથી બનાવવામાં આવે છે."</string>
-    <string name="veg_animal_additives_sci">તેમાં જિલેટિન (E441), કોચીનીલ જંતુનો લાલ રંગ (E120), હાડકાંનું ફોસ્ફેટ (E542), બોન ચાર, પ્રાણીનું લોહીનું પ્લાઝ્મા, કેરાટિન અને પ્રાણીજન્ય એન્ઝાઇમ સામેલ છે.</string>
+    <string name="veg_animal_additives_sci">તેમાં જિલેટિન (E441), કોચીનીલ જંતુનો લાલ રંગ (E120), મધમાખીનું મીણ (E901), લાખ જંતુ શેલેક (E904), હાડકાંનું ફોસ્ફેટ (E542), બોન ચાર, પ્રાણીનું લોહીનું પ્લાઝ્મા, કેરાટિન અને પ્રાણીજન્ય એન્ઝાઇમ સામેલ છે.</string>
 
     <string name="veg_suspect_enzymes_title">શંકાસ્પદ સ્ત્રોતવાળા એન્ઝાઇમ અને પ્રોટીન</string>
     <string name="veg_suspect_enzymes_subtitle">રેનેટ, પેપ્સિન, આઇસિંગ્લાસ, કોલેજન, આલ્બ્યુમિન, કાઇટિન/કાઇટોસન, ઉત્સેચકો</string>

@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy &bull; SatvikScan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0F5132;
+            --primary-light: #198754;
+            --primary-subtle: #E8F5E9;
+            --primary-accent: #20c997;
+            --bg-gradient-start: #F4F7F5;
+            --bg-gradient-end: #EBF3EE;
+            --card-bg: #FFFFFF;
+            --text-main: #111827;
+            --text-secondary: #4B5563;
+            --text-muted: #6B7280;
+            --border-color: #E5E7EB;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+            --shadow-lg: 0 12px 28px -4px rgba(15, 81, 50, 0.08), 0 4px 12px -2px rgba(0, 0, 0, 0.04);
+            --radius-sm: 8px;
+            --radius-md: 14px;
+            --radius-lg: 20px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: linear-gradient(180deg, var(--bg-gradient-start) 0%, var(--bg-gradient-end) 100%);
+            color: var(--text-main);
+            line-height: 1.7;
+            padding: 40px 16px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+
+        /* Hero Header */
+        .header-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 40px 36px;
+            margin-bottom: 28px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(15, 81, 50, 0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--primary) 0%, var(--primary-accent) 100%);
+        }
+
+        .brand-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--primary-subtle);
+            color: var(--primary);
+            font-size: 13px;
+            font-weight: 700;
+            padding: 6px 14px;
+            border-radius: 9999px;
+            margin-bottom: 16px;
+            letter-spacing: 0.3px;
+        }
+
+        .brand-badge svg {
+            width: 14px;
+            height: 14px;
+            fill: currentColor;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--primary);
+            letter-spacing: -0.5px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .app-id-pill {
+            font-size: 13px;
+            font-weight: 600;
+            background: #F3F4F6;
+            color: #374151;
+            padding: 3px 10px;
+            border-radius: 6px;
+            border: 1px solid #E5E7EB;
+            font-family: monospace;
+        }
+
+        .subtitle {
+            font-size: 15px;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        .meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            padding-top: 18px;
+            border-top: 1px solid var(--border-color);
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        .meta-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* Highlight Grid */
+        .highlight-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-bottom: 28px;
+        }
+
+        .highlight-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-md);
+            padding: 22px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .highlight-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+            border-color: rgba(25, 135, 84, 0.3);
+        }
+
+        .highlight-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            background: var(--primary-subtle);
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 12px;
+        }
+
+        .highlight-icon svg {
+            width: 22px;
+            height: 22px;
+            fill: currentColor;
+        }
+
+        .highlight-card h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 6px;
+        }
+
+        .highlight-card p {
+            font-size: 13px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        /* Content Sections */
+        .content-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 36px;
+            margin-bottom: 24px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .section-num {
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            background: var(--primary-subtle);
+            color: var(--primary);
+            font-weight: 800;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary);
+            letter-spacing: -0.3px;
+        }
+
+        p {
+            font-size: 15px;
+            color: var(--text-secondary);
+            margin-bottom: 14px;
+        }
+
+        ul {
+            margin: 12px 0 16px 20px;
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        /* Table styling */
+        .table-responsive {
+            overflow-x: auto;
+            margin: 18px 0;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-color);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            text-align: left;
+        }
+
+        th {
+            background: #F9FAFB;
+            color: var(--text-main);
+            font-weight: 700;
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        td {
+            padding: 14px 16px;
+            border-bottom: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            vertical-align: top;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .pill-green {
+            display: inline-block;
+            background: #DEF7EC;
+            color: #03543F;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+
+        .pill-blue {
+            display: inline-block;
+            background: #E1EFFE;
+            color: #1E429F;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+
+        /* Callout Box */
+        .callout-box {
+            background: #F0FDF4;
+            border-left: 4px solid var(--primary-light);
+            border-radius: var(--radius-sm);
+            padding: 18px 20px;
+            margin: 20px 0;
+            display: flex;
+            gap: 14px;
+        }
+
+        .callout-box svg {
+            width: 24px;
+            height: 24px;
+            fill: var(--primary);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .callout-box p {
+            margin: 0;
+            color: #166534;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        .footer-card {
+            text-align: center;
+            padding: 32px 16px;
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        .footer-card a {
+            color: var(--primary);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .footer-card a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 16px 8px;
+            }
+            .header-card, .content-card {
+                padding: 24px 18px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- Header Card -->
+        <div class="header-card">
+            <span class="brand-badge">
+                <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                Google Play Policy Compliant
+            </span>
+            <h1>
+                SatvikScan Privacy Policy
+                <span class="app-id-pill">com.satvikscan.app</span>
+            </h1>
+            <p class="subtitle">Official Privacy & Legal Transparency Statement for Users and Google Play Reviewers.</p>
+
+            <div class="meta-bar">
+                <div class="meta-item">
+                    <strong>Developer:</strong> Dharmik Chitroda
+                </div>
+                <div class="meta-item">
+                    <strong>Effective Date:</strong> November 1, 2026
+                </div>
+                <div class="meta-item">
+                    <strong>Version:</strong> 1.0.0
+                </div>
+                <div class="meta-item">
+                    <strong>Contact:</strong> dharmikchitroda@gmail.com
+                </div>
+            </div>
+        </div>
+
+        <!-- 4 Quick Highlight Cards -->
+        <div class="highlight-grid">
+            <div class="highlight-card">
+                <div class="highlight-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm4.59-12.42L10 14.17l-2.59-2.58L6 13l4 4 8-8z"/></svg>
+                </div>
+                <h3>Zero Personal Tracking</h3>
+                <p>No user account, phone number, name, or advertising IDs are collected.</p>
+            </div>
+
+            <div class="highlight-card">
+                <div class="highlight-icon">
+                    <svg viewBox="0 0 24 24"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+                </div>
+                <h3>Camera Stream Discarded</h3>
+                <p>Camera frames are analyzed in temporary RAM by ML Kit and immediately wiped.</p>
+            </div>
+
+            <div class="highlight-card">
+                <div class="highlight-icon">
+                    <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+                </div>
+                <h3>100% On-Device Storage</h3>
+                <p>Scan history and custom food restrictions stay only on your physical device.</p>
+            </div>
+
+            <div class="highlight-card">
+                <div class="highlight-icon">
+                    <svg viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                </div>
+                <h3>Secure & Encrypted</h3>
+                <p>All database queries strictly use encrypted HTTPS/TLS 1.3 connections.</p>
+            </div>
+        </div>
+
+        <!-- Section 1: Introduction -->
+        <div class="content-card">
+            <div class="section-header">
+                <div class="section-num">1</div>
+                <h2>Introduction & Scope</h2>
+            </div>
+            <p>Welcome to <strong>SatvikScan</strong> (Package: <code>com.satvikscan.app</code>), developed by <strong>Dharmik Chitroda</strong>. SatvikScan is an Android application engineered to help consumers verify food product ingredients according to strict religious and dietary practices, including <strong>Jain</strong>, <strong>Swaminarayan</strong>, <strong>Vegan</strong>, and customizable dietary restrictions.</p>
+            <p>We believe strongly in user privacy. This Privacy Policy informs you about how SatvikScan handles device permissions, why they are required, what network interactions occur, and confirms that <strong>no personal information is sold, shared, or collected</strong>.</p>
+        </div>
+
+        <!-- Section 2: Permissions -->
+        <div class="content-card">
+            <div class="section-header">
+                <div class="section-num">2</div>
+                <h2>Android Device Permissions & Usage</h2>
+            </div>
+            <p>SatvikScan requests only the minimal set of permissions strictly necessary to execute its food scanning functionality:</p>
+
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Android Permission</th>
+                            <th>Purpose</th>
+                            <th>Data Handling</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>android.permission.CAMERA</code></td>
+                            <td>Real-time scanning of product barcodes and OCR recognition of printed ingredient text.</td>
+                            <td><span class="pill-green">Processed in RAM</span> Frames are analyzed live via Google ML Kit and instantly discarded. <strong>No images or videos are ever saved to disk or uploaded.</strong></td>
+                        </tr>
+                        <tr>
+                            <td><code>android.permission.INTERNET</code></td>
+                            <td>Querying product barcodes against Firebase Firestore and Open Food Facts database.</td>
+                            <td><span class="pill-blue">Anonymous</span> Only numeric barcode digits (e.g. <code>8901030383829</code>) are transmitted. No user identity or device token is attached.</td>
+                        </tr>
+                        <tr>
+                            <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+                            <td>Verifying network connection status prior to initiating barcode lookups.</td>
+                            <td><span class="pill-green">Local Check</span> Evaluated locally to trigger offline warning dialog when no network is active. No external transmission.</td>
+                        </tr>
+                        <tr>
+                            <td><code>android.permission.VIBRATE</code></td>
+                            <td>Brief haptic feedback (150ms vibration) upon successful barcode detection.</td>
+                            <td><span class="pill-green">Hardware Only</span> Triggers physical vibration motor on-device. No data collection.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="callout-box">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                <p><strong>Explicit Camera Guarantee:</strong> SatvikScan will never photograph you, record background footage, or save scanned food packet photos to your gallery or cloud. Camera hardware access ceases the moment you leave the scanning screen.</p>
+            </div>
+        </div>
+
+        <!-- Section 3: Data Safety & Storage -->
+        <div class="content-card">
+            <div class="section-header">
+                <div class="section-num">3</div>
+                <h2>Data Safety & Local Storage</h2>
+            </div>
+            <p>In accordance with Google Play's <strong>Data Safety</strong> standards, here is our full disclosure:</p>
+            <ul>
+                <li><strong>No User Account or Login:</strong> You can use all features of SatvikScan anonymously without providing an email, username, or phone number.</li>
+                <li><strong>On-Device Room Database:</strong> Your recent scan history, selected dietary preference, and customized ingredient exclusions (e.g., avoiding specific food additives) are stored purely inside your phone's internal storage (SQLite/Room).</li>
+                <li><strong>User Data Deletion:</strong> You have full control. You can clear your entire scan history at any time from the History screen. Furthermore, uninstalling the app permanently purges all locally stored data.</li>
+                <li><strong>No Advertising / Analytics SDKs:</strong> SatvikScan does not embed third-party advertising SDKs (such as AdMob or Facebook Ads) and does not sell or broker user data to data aggregators.</li>
+            </ul>
+        </div>
+
+        <!-- Section 4: Third-Party Services -->
+        <div class="content-card">
+            <div class="section-header">
+                <div class="section-num">4</div>
+                <h2>Third-Party Services & APIs</h2>
+            </div>
+            <p>SatvikScan relies on reputable third-party developer platforms to look up ingredient records:</p>
+            <ul>
+                <li><strong>Google ML Kit (Google LLC):</strong> Embedded on-device machine learning library for barcode decoding and OCR text extraction. Runs locally without transmitting captured image frames.</li>
+                <li><strong>Firebase Firestore & Cloud Storage (Google LLC):</strong> Cloud backend used to store verified product packshots, verified ingredient profiles, and remote configuration toggles. Governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
+                <li><strong>Open Food Facts API:</strong> An open-access community food database used as a secondary fallback lookup when a product is not yet in SatvikScan's verified library. Governed by <a href="https://world.openfoodfacts.org/terms-of-use" target="_blank" rel="noopener">Open Food Facts Terms & Privacy</a>.</li>
+            </ul>
+        </div>
+
+        <!-- Section 5: Children's Privacy & Security -->
+        <div class="content-card">
+            <div class="section-header">
+                <div class="section-num">5</div>
+                <h2>Children's Privacy & Security</h2>
+            </div>
+            <p><strong>Children's Privacy (COPPA & GDPR-K):</strong> SatvikScan does not knowingly collect, solicit, or maintain personal information from children under 13 years of age. Since the app collects no personal identifiers from any user, it is safe for all audiences.</p>
+            <p><strong>Security:</strong> All network requests made to Firebase and Open Food Facts are secured via Transport Layer Security (TLS 1.2/1.3) HTTPS encryption, protecting data from unauthorized interception or tampering.</p>
+        </div>
+
+        <!-- Section 6: Legal & Dietary Disclaimer -->
+        <div class="content-card">
+            <div class="section-header">
+                <div class="section-num">6</div>
+                <h2>Important Dietary & Health Disclaimer</h2>
+            </div>
+            <p>SatvikScan provides ingredient assessments for dietary reference and religious guidance based on manufacturer ingredient labels and database records. Manufacturers may reformulate products or modify production facilities without immediate notice.</p>
+            <p><strong>Always inspect the physical packaging</strong> before consumption if you have severe food allergies, medical conditions (such as celiac disease), or strict religious vows.</p>
+        </div>
+
+        <!-- Section 7: Contact -->
+        <div class="content-card">
+            <div class="section-header">
+                <div class="section-num">7</div>
+                <h2>Contact Information</h2>
+            </div>
+            <p>If you have any questions, suggestions, or concerns regarding this Privacy Policy or your data privacy while using SatvikScan, please contact us directly:</p>
+            <p style="margin-top: 14px;">
+                <strong>Developer:</strong> Dharmik Chitroda<br>
+                <strong>Application:</strong> SatvikScan (Android)<br>
+                <strong>Email:</strong> <a href="mailto:dharmikchitroda@gmail.com" style="color: var(--primary); font-weight: 600;">dharmikchitroda@gmail.com</a>
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer-card">
+            <p>&copy; 2026 SatvikScan &bull; Developed by Dharmik Chitroda &bull; All Rights Reserved.</p>
+            <p style="margin-top: 4px; font-size: 12px;">This document satisfies Google Play Developer Program Policies for App Store Listings & In-App Transparency.</p>
+        </div>
+
+    </div>
+</body>
+</html>
