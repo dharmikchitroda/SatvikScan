@@ -14,8 +14,8 @@ android {
         applicationId = "com.satvikscan.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 5
-        versionName = "1.3"
+        versionCode = 6
+        versionName = "1.4"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -69,7 +69,7 @@ dependencies {
 
     //for navigation
     implementation(libs.androidx.navigation.compose)
-
+    
     //camerax
     implementation(libs.androidx.camera.camera2) // camera logic actual
     implementation(libs.androidx.camera.lifecycle) // start or stop

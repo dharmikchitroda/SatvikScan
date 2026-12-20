@@ -41,7 +41,7 @@ import coil.request.ImageRequest
 import com.satvikscan.app.R
 
 @Composable
-fun Splash2(
+fun ScanDetectOnboardingScreen(
     onNextClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {

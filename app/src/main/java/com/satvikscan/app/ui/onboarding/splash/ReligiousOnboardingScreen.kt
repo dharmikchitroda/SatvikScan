@@ -36,7 +36,7 @@ import androidx.compose.ui.unit.sp
 import com.satvikscan.app.R
 
 @Composable
-fun Splash1(
+fun ReligiousOnboardingScreen(
     onLetsBeginClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {

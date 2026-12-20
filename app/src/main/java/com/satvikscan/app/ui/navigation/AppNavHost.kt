@@ -75,9 +75,9 @@ import com.satvikscan.app.ui.profile.SendFeedbackScreen
 import com.satvikscan.app.ui.profile.UserProfileScreen
 import com.satvikscan.app.ui.scan.CameraScanScreen
 import com.satvikscan.app.ui.scan.ResultScreen
-import com.satvikscan.app.ui.onboarding.splash.Splash1
-import com.satvikscan.app.ui.onboarding.splash.Splash2
-import com.satvikscan.app.ui.onboarding.splash.Splash3
+import com.satvikscan.app.ui.onboarding.splash.ReligiousOnboardingScreen
+import com.satvikscan.app.ui.onboarding.splash.ScanDetectOnboardingScreen
+import com.satvikscan.app.ui.onboarding.splash.DisclaimerConsentScreen
 import com.satvikscan.app.ui.diet.DietViewModel
 import com.satvikscan.app.ui.history.HistoryViewModel
 import com.satvikscan.app.ui.home.HomeViewModel
@@ -359,7 +359,7 @@ fun AppNavHost(
 
             }
             composable(RouteName.ReligiousOnboardingScreen) {
-                Splash1(
+                ReligiousOnboardingScreen(
                     onLetsBeginClick = {
                         navController.navigate(RouteName.ScanDetectOnboardingScreen)
                     }
@@ -367,7 +367,7 @@ fun AppNavHost(
             }
 
             composable(RouteName.ScanDetectOnboardingScreen) {
-                Splash2(
+                ScanDetectOnboardingScreen(
                     onNextClick = {
                         navController.navigate(RouteName.DisclaimerConsentScreen)
                     }
@@ -375,7 +375,7 @@ fun AppNavHost(
             }
 
             composable(RouteName.DisclaimerConsentScreen) {
-                Splash3(
+                DisclaimerConsentScreen(
                     onUnderstandClick = {
                         navController.navigate(RouteName.WelcomeScreen) {
                             popUpTo(RouteName.ReligiousOnboardingScreen) { inclusive = true }
