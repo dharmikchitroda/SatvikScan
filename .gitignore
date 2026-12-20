@@ -21,3 +21,5 @@ brain/
 *.jks
 *.keystore
 
+/app/release/
+*.aab
