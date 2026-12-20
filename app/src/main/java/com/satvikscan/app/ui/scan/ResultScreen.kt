@@ -385,7 +385,7 @@ fun ResultScreen(
                     Spacer(modifier = Modifier.height(24.dp))
 
                     if (isSafe) {
-                        // ✅ Safe product: "All Clear" section dikhao, ingredients card nahi
+                        // Safe product: "All Clear" section dikhao, ingredients card nahi
                         Card(
                             modifier = Modifier
                                 .fillMaxWidth()

@@ -51,7 +51,7 @@ import com.satvikscan.app.R
 fun DisclaimerConsentScreen(
     onUnderstandClick: () -> Unit,
     modifier: Modifier = Modifier
-) {
+){
     var isDataDisclaimerChecked by remember { mutableStateOf(false) }
     var isTermsChecked by remember { mutableStateOf(false) }
     val isButtonEnabled = isDataDisclaimerChecked && isTermsChecked
@@ -74,7 +74,7 @@ fun DisclaimerConsentScreen(
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
 
-        // ✅ Image Box: weight(1.15f) SAME as original (design unchanged)
+        //  Image Box: weight(1.15f) SAME as original (design unchanged)
         Box(
             modifier = Modifier
                 .fillMaxWidth()
@@ -90,7 +90,7 @@ fun DisclaimerConsentScreen(
             )
         }
 
-        // ✅ Content Column: weight(0.85f) SAME + yahan verticalScroll add kiya
+        //  Content Column: weight(0.85f) SAME + yahan verticalScroll add kiya
         Column(
             modifier = Modifier
                 .fillMaxWidth()
@@ -126,7 +126,7 @@ fun DisclaimerConsentScreen(
                 }
             }
 
-            // ✅ Inner Column: weight(1f) HATAYA (scroll ke andar weight crash karta hai)
+            //  Inner Column: weight(1f) HATAYA (scroll ke andar weight crash karta hai)
             Column(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalAlignment = Alignment.CenterHorizontally,
@@ -226,7 +226,7 @@ fun DisclaimerConsentScreen(
             }
         }
 
-        // ✅ Button: SAME as original, scroll ke BAHAR, hamesha neeche dikhega
+        //  Button: SAME as original, scroll ke BAHAR, hamesha neeche dikhega
         Box(
             modifier = Modifier
                 .fillMaxWidth()
